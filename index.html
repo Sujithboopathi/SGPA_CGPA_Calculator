@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SGPA & CGPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>SGPA & CGPA Calculator</h1>
+
+    <!-- STUDENT DETAILS -->
+    <h2>Student Details</h2>
+    <input type="text" id="college" placeholder="College Name">
+    <input type="text" id="student" placeholder="Student Name">
+    <input type="text" id="regno" placeholder="Register Number">
+
+    <!-- SGPA -->
+    <h2>SGPA Calculation (Subject-wise)</h2>
+    <input type="number" id="subjects" placeholder="Number of Subjects" oninput="generateSubjects()">
+
+    <div id="subjectsDiv"></div>
+    <button onclick="calculateSGPA()">Calculate SGPA</button>
+
+    <!-- CGPA -->
+    <h2>CGPA Calculation (Semester-wise)</h2>
+    <input type="number" id="semesters" placeholder="Number of Semesters" oninput="generateSemesters()">
+
+    <div id="semestersDiv"></div>
+    <button onclick="calculateCGPA()">Calculate CGPA</button>
+
+    <!-- OUTPUT -->
+    <div class="output" id="finalOutput">
+        <h3>Academic Result</h3>
+
+        <div class="output-grid">
+            <div>College<br><span id="oCollege"></span></div>
+            <div>Register No<br><span id="oReg"></span></div>
+            <div>Student Name<br><span id="oStudent"></span></div>
+            <div>Total Semesters<br><span id="oSem"></span></div>
+
+            <div class="full">
+                Latest SGPA<br>
+                <span class="highlight" id="oSGPA"></span>
+            </div>
+
+            <div class="full">
+                CGPA<br>
+                <span class="highlight" id="oCGPA"></span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

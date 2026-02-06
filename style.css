@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #141E30, #243B55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 900px;
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #243B55;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #141E30;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 18px;
+    background: linear-gradient(to right, #141E30, #243B55);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.subject-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* OUTPUT */
+.output {
+    display: none;
+    margin-top: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #232526, #414345);
+    border-radius: 12px;
+    color: white;
+}
+
+.output h3 {
+    text-align: center;
+    color: #ffd369;
+    letter-spacing: 1px;
+}
+
+.output-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.output-grid div {
+    background: rgba(255,255,255,0.08);
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.full {
+    grid-column: span 2;
+}
+
+.highlight {
+    font-size: 22px;
+    font-weight: bold;
+    color: #00ffcc;
+}
